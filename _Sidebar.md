@@ -1,48 +1,48 @@
-### ### Introduction
+### Introduction
 * [Home](https://github.com/prasadmaduranga/FYPMaven/wiki)
 * Team
 * Product flow
 * Technology stack
 
-### ### Context Identification
+### Context Identification
 * Introduction
 * Functionalities
 * Algorithms & Implementation
 * Remarks
 
-### ### Rule Engine
+### Rule Engine
 * Introduction
 * Functionalities
 * Algorithms & Implementation
 * Remarks
 
-### ### Graph Mapping
+### Graph Mapping
 * Introduction
 * Functionalities
 * Algorithms & Implementation
 * Remarks
 
-### ### Machine Learning Component
+### Machine Learning Component
 * Introduction
 * Functionalities
 * Algorithms & Implementation
 * Remarks
 
-### ### API Reference
+### API Reference
 * Introduction
 * How to use
 * Remarks
 
-### ### Web site
+### Web site
 * Introduction
 * Interfaces
 * Implementation
 * Remarks
 
-### ### Machine Learning Component
+### Machine Learning Component
 * Introduction
 * Functionalities
 * Algorithms & Implementation
 * Remarks
 
-### ### FAQ
+### FAQ
