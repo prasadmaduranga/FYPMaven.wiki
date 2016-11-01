@@ -4,6 +4,11 @@
 * Product flow
 * Technology stack
 
+### Database
+* Introduction
+* ER diagram
+* Tables
+
 ### Context Identification
 * Introduction
 * Functionalities
